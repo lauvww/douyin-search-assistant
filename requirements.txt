@@ -1,0 +1,6 @@
+yt-dlp==2026.3.17
+opencv-python-headless==4.13.0.92
+numpy==2.4.4
+Pillow==12.2.0
+playwright==1.59.0
+rapidocr-onnxruntime==1.2.3
